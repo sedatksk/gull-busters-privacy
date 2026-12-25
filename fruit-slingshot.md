@@ -8,7 +8,7 @@ Fruit Slingshot ("the game") is an Android game made by KafSinKaf ("we"), for pl
 
 - There is no account and no chat. The game never asks for a name, email, phone number, photo or location.
 - Your progress stays on your phone. We never receive it.
-- The videos that give coins or an extra shot come from Google AdMob. Google receives some information about the phone to show them.
+- The videos that give coins, an extra shot, a life or another try of a daily mission come from Google AdMob. Google receives some information about the phone to show them.
 - Players under 18 don't get personalized ads.
 
 ## What is saved on your phone
