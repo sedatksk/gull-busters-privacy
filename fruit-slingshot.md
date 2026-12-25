@@ -10,6 +10,7 @@ Fruit Slingshot ("the game") is an Android game made by KafSinKaf ("we"), for pl
 - Your progress stays on your phone. We never receive it.
 - The videos that give coins, an extra shot, a life or another try of a daily mission come from Google AdMob. Google receives some information about the phone to show them.
 - Players under 18 don't get personalized ads.
+- Coin packs cost real money and are optional. Google Play takes the payment, and we never see your card.
 
 ## What is saved on your phone
 
@@ -30,9 +31,15 @@ You choose whether to watch a video. To have one ready, the game contacts Google
 
 This information is encrypted when it is sent. Google handles it under the [Google Privacy Policy](https://policies.google.com/privacy) and explains it in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). How long Google keeps it is described in [How Google retains data we collect](https://policies.google.com/technologies/retention).
 
+## Coin packs
+
+You can buy coin packs with real money. Google Play takes the payment, so we never see your name, card or other payment details. Google Play tells the game which pack was bought and gives it a purchase code. The game keeps this code on your phone, so that you get your coins exactly once, and sends it back only to Google Play.
+
+As the seller, we can see the orders in our Google Play account, such as the order number, the pack, the price, the date and the buyer's country or region. Google handles payments under the [Google Privacy Policy](https://policies.google.com/privacy).
+
 ## Children under 13
 
-Every ad request for a child is marked as a child's. Google then turns off personalized ads and remarketing, doesn't send the advertising ID, and doesn't pass the request to other advertising companies. Only ads rated for all ages are allowed. We don't ask children for any other information, and we hold none about them. Parents can write to us with any question at the address below.
+Every ad request for a child is marked as a child's. Google then turns off personalized ads and remarketing, doesn't send the advertising ID, and doesn't pass the request to other advertising companies. Only ads rated for all ages are allowed. We don't ask children for any other information. Coin packs can only be bought through Google Play, where parents can require their approval. Parents can write to us with any question at the address below.
 
 ## Players aged 13 to 17
 
@@ -44,7 +51,7 @@ Ads may be personalized, and Google's advertising partners may receive some of t
 
 ## Keeping and deleting information
 
-We have no server and keep no information about players. To delete what the game saved on your phone, including the age group, uninstall the game or clear its storage in the phone's settings. You can delete the backup in your Google account.
+We have no server. Apart from the orders that Google Play lists for us, we keep no information about players. To delete what the game saved on your phone, including the age group, uninstall the game or clear its storage in the phone's settings. You can delete the backup in your Google account.
 
 ## Changes
 
