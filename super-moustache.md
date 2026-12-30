@@ -1,6 +1,6 @@
 # Super Moustache: Misfit Run Privacy Policy
 
-Last updated: December 26, 2026
+Last updated: December 30, 2026
 
 Super Moustache: Misfit Run ("the game") is an Android game made by KafSinKaf ("we"), for players of all ages. This page explains what information the game uses.
 
@@ -10,7 +10,7 @@ Super Moustache: Misfit Run ("the game") is an Android game made by KafSinKaf ("
 - Your progress stays on your phone. We never receive it.
 - You choose whether to watch a video. The videos come from Google AdMob, and Google receives some information about the phone to show them.
 - Players under 18 don't get personalized ads.
-- Four glide items cost real money and are optional. Google Play takes the payment, and we never see your card.
+- Glide items, packs of Gulls and unlimited lives cost real money and are optional. Google Play takes the payment, and we never see your card.
 
 ## What is saved on your phone
 
@@ -31,15 +31,15 @@ A video can give you a life, let you go on from a checkpoint, double your Gulls 
 
 This information is encrypted when it is sent. Google handles it under the [Google Privacy Policy](https://policies.google.com/privacy) and explains it in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). How long Google keeps it is described in [How Google retains data we collect](https://policies.google.com/technologies/retention).
 
-## Glide items
+## Things you can buy
 
-You can buy a glide item for each of the four heroes with real money. It is yours for good. Google Play takes the payment, so we never see your name, card or other payment details. Google Play tells the game which items you own, so that you can restore them on a new phone. It also gives the game a purchase code, which the game sends back only to Google Play to confirm that you got the item.
+With real money you can buy a glide item for each of the four heroes, packs of Gulls, and unlimited lives for 1, 3 or 24 hours. A glide item is yours for good. Gulls and unlimited lives are used up, so they can't be restored on a new phone. Google Play takes the payment, so we never see your name, card or other payment details. Google Play tells the game which glide items you own, so that you can restore them on a new phone. It also gives the game a purchase code, which the game sends back only to Google Play to confirm that you got what you bought. For Gulls and unlimited lives, the game also keeps a short mark made from this code on your phone, so that the same purchase isn't counted twice.
 
 As the seller, we can see the orders in our Google Play account, such as the order number, the item, the price, the date and the buyer's country or region. Google handles payments under the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## Children under 13
 
-Every ad request for a child is marked as a child's. Google then turns off personalized ads and remarketing, doesn't send the advertising ID, and doesn't pass the request to other advertising companies. Only ads rated for all ages are allowed. We don't ask children for any other information. Glide items can only be bought through Google Play, where parents can require their approval. Parents can write to us with any question at the address below.
+Every ad request for a child is marked as a child's. Google then turns off personalized ads and remarketing, doesn't send the advertising ID, and doesn't pass the request to other advertising companies. Only ads rated for all ages are allowed. We don't ask children for any other information. Purchases can only be made through Google Play, where parents can require their approval. Parents can write to us with any question at the address below.
 
 ## Players aged 13 to 17
 
